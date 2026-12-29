@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tempCodeRunnerFile.py
+access.log
+data/sample_logs.backup.jsonl
+.env
