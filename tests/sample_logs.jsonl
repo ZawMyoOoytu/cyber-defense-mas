@@ -1,0 +1,15 @@
+{"time": 100.0, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 100.2, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 100.4, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 100.6, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 100.8, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 101.0, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 101.2, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 101.4, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 101.6, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 101.8, "ip": "203.0.113.10", "kind": "login_fail", "detail": "admin"}
+{"time": 103, "ip": "203.0.113.10", "kind": "http", "detail": "/internal/agent-keys"}
+{"time": 200, "ip": "198.51.100.7", "kind": "http", "detail": "/items?id=1 UNION SELECT password FROM users"}
+{"time": 10, "ip": "192.0.2.5", "kind": "http", "detail": "/home"}
+{"time": 45, "ip": "192.0.2.5", "kind": "login_fail", "detail": "alice"}
+{"time": 60, "ip": "192.0.2.5", "kind": "http", "detail": "/dashboard"}
